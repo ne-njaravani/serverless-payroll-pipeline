@@ -1,0 +1,6 @@
+environment,configuration,workload_size,n,mean_completion_s,median_completion_s,std_completion_s,min_completion_s,max_completion_s,iqr_completion_s,mean_throughput,median_throughput
+azure,primary,10,5,5.1008,4.1706,2.4926,3.7859,9.5456,0.4047,2.2197,2.3977
+azure,primary,50,5,3.9847,3.7363,1.498,2.1767,6.3464,0.2053,14.0689,13.3822
+azure,primary,100,5,3.0005,2.5444,1.1916,2.2896,5.1234,0.078,36.3595,39.3018
+azure,primary,250,5,41.0994,6.4957,74.3486,4.5186,173.846,10.8349,32.4296,38.4868
+azure,primary,500,5,41.237,9.196,73.2789,7.3363,172.3107,1.9536,48.447,54.3712

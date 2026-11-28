@@ -1,0 +1,2 @@
+environment,configuration,workload_size,repetition,seed,batch_id,start_time_utc,http_status,submission_duration_s,accepted,expected_employees,completed_employees,completion_rate_pct,end_to_end_duration_s,throughput_employees_per_s,timed_out,error,region,notes
+azure,primary,1,1,3212,PAY-20261103202846-1-1-74aa7ef6,2026-11-03T20:28:46.601982+00:00,202,2.6083048000000417,True,1,1,100.0,12.1447,0.0823,False,,francecentral,warmup; exclude from analysis

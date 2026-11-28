@@ -1,0 +1,2 @@
+environment,configuration,workload_size,repetition,seed,batch_id,start_time_utc,http_status,submission_duration_s,accepted,expected_employees,completed_employees,completion_rate_pct,end_to_end_duration_s,throughput_employees_per_s,timed_out,error,region,notes
+azure,primary,1,1,3212,PAY-20261103201012-1-1-85501139,2026-11-03T20:10:12.694062+00:00,,,False,1,0,0.0,0.0739,0.0,False,URLError: <urlopen error [Errno 11001] getaddrinfo failed>,francecentral,warmup; exclude from analysis
